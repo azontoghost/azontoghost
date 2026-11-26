@@ -34,7 +34,7 @@ Highlights of technologies and tools I work with:
 
 ## Current Focus
 - Web development
-- Scientific researcher
+- Scientific research
 - App development
 - Open source projects
 - Building user-first interfaces
