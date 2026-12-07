@@ -16,11 +16,6 @@ My work includes web development 🌐, open source 📂, and creating practical 
 I enjoy learning new technologies 📚 and exploring different aspects of software engineering.
 I am currently showcasing my work through my open/close-source projects on GitHub 🐙.
 
-## Languages Used
-This repository currently uses:
-
-- **HTML**
-
 ## Skills
 Highlights of technologies and tools I work with:
 
