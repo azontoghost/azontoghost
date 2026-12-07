@@ -5,6 +5,9 @@
 [![GitHub](https://img.shields.io/badge/GitHub-azontoghost-181717?style=flat&logo=github)](https://github.com/azontoghost)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](#)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=flat&logo=web)](#)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=TMcM7BcAAAAJ&hl=en&oi=ao)
+[![Web of Science](https://img.shields.io/badge/Web%20of%20Science-Profile-5B6ABF?style=flat)](https://www.webofscience.com/wos/author/record/I-3854-2015)
+[![Scopus](https://img.shields.io/badge/Scopus-Profile-E9711C?style=flat&logo=scopus&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=57105546200)
 
 ---
 
